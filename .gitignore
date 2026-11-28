@@ -1,0 +1,30 @@
+# Node.js dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+
+# Testing
+coverage/
+.pytest_cache/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+
+# IDE
+.idea/
